@@ -1,0 +1,5 @@
+../Core/Src/aes.c:137:6:AES_CTR_Init	1
+../Core/Src/aes.c:149:5:AES_CTR_Update	1
+../Core/Src/aes.c:164:6:AES_CTR_Free	1
+../Core/Src/aes.c:169:5:AES_Encrypt	1
+../Core/Src/aes.c:178:5:AES_Decrypt	1

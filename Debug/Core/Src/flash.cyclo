@@ -1,0 +1,4 @@
+../Core/Src/flash.c:14:19:Flash_WriteWord	1
+../Core/Src/flash.c:34:19:Flash_WriteBuffer	3
+../Core/Src/flash.c:62:6:Flash_ReadBuffer	1
+../Core/Src/flash.c:72:19:Flash_EraseSector	1

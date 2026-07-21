@@ -1,0 +1,7 @@
+../Core/Src/boot_state.c:155:17:ComputeCRC	16	static
+../Core/Src/boot_state.c:164:10:Slot_GetStartAddr	16	static
+../Core/Src/boot_state.c:169:10:Slot_GetMetadataAddr	16	static
+../Core/Src/boot_state.c:174:6:BootState_Init	16	static
+../Core/Src/boot_state.c:193:6:BootState_Load	64	static
+../Core/Src/boot_state.c:220:13:IsErased	24	static
+../Core/Src/boot_state.c:232:6:BootState_Save	56	static

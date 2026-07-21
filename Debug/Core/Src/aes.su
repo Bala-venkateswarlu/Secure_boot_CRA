@@ -1,0 +1,5 @@
+../Core/Src/aes.c:137:6:AES_CTR_Init	16	static
+../Core/Src/aes.c:149:5:AES_CTR_Update	48	static
+../Core/Src/aes.c:164:6:AES_CTR_Free	16	static
+../Core/Src/aes.c:169:5:AES_Encrypt	352	static
+../Core/Src/aes.c:178:5:AES_Decrypt	24	static

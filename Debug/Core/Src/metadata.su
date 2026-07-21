@@ -1,0 +1,3 @@
+../Core/Src/metadata.c:31:25:Metadata_Get	4	static
+../Core/Src/metadata.c:39:6:Metadata_IsValid	16	static
+../Core/Src/metadata.c:62:6:Metadata_Print	24	static

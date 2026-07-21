@@ -1,0 +1,4 @@
+../Core/Src/boot.c:190:20:ImageState_Name	7
+../Core/Src/boot.c:204:13:SlotChar	2
+../Core/Src/boot.c:213:13:RollbackToOtherSlot	3
+../Core/Src/boot.c:237:6:Bootloader_Main	10

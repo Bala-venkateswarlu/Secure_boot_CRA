@@ -1,0 +1,6 @@
+../Core/Src/update_manager.c:966:13:StagedMetadata_IsValid	4
+../Core/Src/update_manager.c:979:13:VerifyEncryptedImage	5
+../Core/Src/update_manager.c:1036:13:InstallEncryptedImage	4
+../Core/Src/update_manager.c:1076:13:EraseSlot	4
+../Core/Src/update_manager.c:1103:13:EraseStaging	4
+../Core/Src/update_manager.c:1120:6:UpdateManager_CheckAndInstall	21

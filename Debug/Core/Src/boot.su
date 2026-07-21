@@ -1,0 +1,4 @@
+../Core/Src/boot.c:190:20:ImageState_Name	16	static
+../Core/Src/boot.c:204:13:SlotChar	16	static
+../Core/Src/boot.c:213:13:RollbackToOtherSlot	32	static
+../Core/Src/boot.c:237:6:Bootloader_Main	72	static

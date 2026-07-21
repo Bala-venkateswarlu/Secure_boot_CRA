@@ -1,0 +1,2 @@
+../Core/Src/ecdsa.c:147:6:Crypto_VerifyECDSA	7
+../Core/Src/ecdsa.c:228:6:ECDSA_VerifyAt	2
